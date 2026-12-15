@@ -1,0 +1,9 @@
+{
+ "feeds": {
+  "nvdcve-2.0-2026.json.gz": {
+   "gzip_sha256": "1182553cf1a8dba079bde6f7a17d3686ca8226951e856c7f2511da8c4208238f",
+   "items_read": 90219,
+   "timestamp": "2026-11-12T03:00:01.7008241"
+  }
+ }
+}

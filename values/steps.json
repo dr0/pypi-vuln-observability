@@ -1,0 +1,351 @@
+[
+ {
+  "script": "scripts/03_build_advisories_latest.py",
+  "route": "inputs",
+  "args": [
+   "--count-keys"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/09_record_measures.py",
+  "route": "inputs",
+  "args": [
+   "--count-keys"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/10_record_tables.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/03_build_advisories_latest.py",
+   "scripts/09_record_measures.py"
+  ]
+ },
+ {
+  "script": "scripts/15_measures_advisory.py",
+  "route": "inputs",
+  "args": [
+   "--count-keys"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/18_measures_tables.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/03_build_advisories_latest.py",
+   "scripts/09_record_measures.py",
+   "scripts/10_record_tables.py"
+  ]
+ },
+ {
+  "script": "scripts/27_review_order_test.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/29_exposure_tails.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/33_events_prior_state.py",
+  "route": "inputs",
+  "args": [
+   "--count-keys"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/34_events_prior_state_tables.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/37_record_fragility_to_load.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/38_cvss4.py",
+  "route": "inputs",
+  "args": [
+   "--register-agreement"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/42_code_sample_tables.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/90_evidence_states.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/18_measures_tables.py",
+   "scripts/27_review_order_test.py",
+   "scripts/33_events_prior_state.py",
+   "scripts/34_events_prior_state_tables.py"
+  ]
+ },
+ {
+  "script": "scripts/91_inspection.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/42_code_sample_tables.py"
+  ]
+ },
+ {
+  "script": "scripts/93_thresholds.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/18_measures_tables.py",
+   "scripts/90_evidence_states.py"
+  ]
+ },
+ {
+  "script": "scripts/99l_transitions.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/18_measures_tables.py",
+   "scripts/90_evidence_states.py"
+  ]
+ },
+ {
+  "script": "scripts/99m_reach_rank.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/99n_replacements.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/91_inspection.py"
+  ]
+ },
+ {
+  "script": "scripts/99q_inspection_nb_and_d1.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/42_code_sample_tables.py",
+   "scripts/91_inspection.py"
+  ]
+ },
+ {
+  "script": "scripts/99s_figure_facts.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/09_record_measures.py",
+   "scripts/10_record_tables.py",
+   "scripts/29_exposure_tails.py"
+  ]
+ },
+ {
+  "script": "scripts/99v_data_checks.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/03_build_advisories_latest.py",
+   "scripts/09_record_measures.py",
+   "scripts/10_record_tables.py",
+   "scripts/27_review_order_test.py",
+   "scripts/29_exposure_tails.py",
+   "scripts/33_events_prior_state.py",
+   "scripts/34_events_prior_state_tables.py",
+   "scripts/99l_transitions.py",
+   "scripts/99s_figure_facts.py"
+  ]
+ },
+ {
+  "script": "scripts/99w_censoring.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/03_build_advisories_latest.py",
+   "scripts/09_record_measures.py",
+   "scripts/10_record_tables.py"
+  ]
+ },
+ {
+  "script": "scripts/99x_concentration.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/18_measures_tables.py",
+   "scripts/29_exposure_tails.py"
+  ]
+ },
+ {
+  "script": "scripts/99y_deployed.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/33_events_prior_state.py",
+   "scripts/34_events_prior_state_tables.py"
+  ]
+ },
+ {
+  "script": "scripts/99z_inspection.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/03_build_advisories_latest.py",
+   "scripts/42_code_sample_tables.py",
+   "scripts/99q_inspection_nb_and_d1.py"
+  ]
+ },
+ {
+  "script": "scripts/99zi_prehistory.py",
+  "route": "inputs",
+  "args": [],
+  "after": [
+   "scripts/33_events_prior_state.py",
+   "scripts/34_events_prior_state_tables.py"
+  ]
+ },
+ {
+  "script": "scripts/99zj_edge_audit.py",
+  "route": "inputs",
+  "args": [],
+  "after": [
+   "scripts/03_build_advisories_latest.py",
+   "scripts/09_record_measures.py",
+   "scripts/10_record_tables.py",
+   "scripts/18_measures_tables.py",
+   "scripts/27_review_order_test.py",
+   "scripts/29_exposure_tails.py",
+   "scripts/33_events_prior_state.py",
+   "scripts/34_events_prior_state_tables.py",
+   "scripts/90_evidence_states.py",
+   "scripts/99l_transitions.py",
+   "scripts/99zi_prehistory.py"
+  ]
+ },
+ {
+  "script": "scripts/99zk_reused_names.py",
+  "route": "inputs",
+  "args": [],
+  "after": [
+   "scripts/90_evidence_states.py"
+  ]
+ },
+ {
+  "script": "scripts/99zo_panel.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/99l_transitions.py"
+  ]
+ },
+ {
+  "script": "scripts/99zp_inspect.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": []
+ },
+ {
+  "script": "scripts/99zq_cluster.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/09_record_measures.py",
+   "scripts/10_record_tables.py",
+   "scripts/18_measures_tables.py"
+  ]
+ },
+ {
+  "script": "scripts/99zr_version_reach.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/18_measures_tables.py"
+  ]
+ },
+ {
+  "script": "scripts/99zzd_base_2026.py",
+  "route": "inputs",
+  "args": [
+   "--force"
+  ],
+  "after": [
+   "scripts/18_measures_tables.py",
+   "scripts/34_events_prior_state_tables.py",
+   "scripts/90_evidence_states.py",
+   "scripts/93_thresholds.py"
+  ]
+ },
+ {
+  "script": "scripts/study_rules.py",
+  "route": "offline",
+  "args": [
+   "--force"
+  ],
+  "after": []
+ }
+]

@@ -1,0 +1,1136 @@
+[
+ {
+  "key": "alias_dropped.scored.advisories",
+  "value": 5,
+  "unit": "count",
+  "display": "5"
+ },
+ {
+  "key": "alias_dropped.scored.advisories.2025",
+  "value": 5,
+  "unit": "count",
+  "display": "5"
+ },
+ {
+  "key": "c.P1.share",
+  "value": 0.75,
+  "unit": "share",
+  "display": "75.00%"
+ },
+ {
+  "key": "c.P2.share",
+  "value": 0.5,
+  "unit": "share",
+  "display": "50.00%"
+ },
+ {
+  "key": "c.P3.share",
+  "value": 1.0,
+  "unit": "share",
+  "display": "100.00%"
+ },
+ {
+  "key": "c.P4.share",
+  "value": 0.3333333333333333,
+  "unit": "share",
+  "display": "33.33%"
+ },
+ {
+  "key": "c.P5.share",
+  "value": 0.16666666666666666,
+  "unit": "share",
+  "display": "16.67%"
+ },
+ {
+  "key": "c.P6.share",
+  "value": 0.6666666666666666,
+  "unit": "share",
+  "display": "66.67%"
+ },
+ {
+  "key": "c.frame.euvd_new",
+  "value": 286,
+  "unit": "count",
+  "display": "286"
+ },
+ {
+  "key": "c.frame.nvd_read",
+  "value": 48,
+  "unit": "count",
+  "display": "48"
+ },
+ {
+  "key": "c.frame.open",
+  "value": 272,
+  "unit": "count",
+  "display": "272"
+ },
+ {
+  "key": "c.frame.packages",
+  "value": 606,
+  "unit": "count",
+  "display": "606"
+ },
+ {
+  "key": "c.items",
+  "value": 32,
+  "unit": "count",
+  "display": "32"
+ },
+ {
+  "key": "c.judges_per_item",
+  "value": 1,
+  "unit": "count",
+  "display": "1"
+ },
+ {
+  "key": "c.no.reason1",
+  "value": 7,
+  "unit": "count",
+  "display": "7"
+ },
+ {
+  "key": "c.no.reason2",
+  "value": 4,
+  "unit": "count",
+  "display": "4"
+ },
+ {
+  "key": "c.no.reason3",
+  "value": 3,
+  "unit": "count",
+  "display": "3"
+ },
+ {
+  "key": "c.pool",
+  "value": 148,
+  "unit": "count",
+  "display": "148"
+ },
+ {
+  "key": "c.yes",
+  "value": 18,
+  "unit": "count",
+  "display": "18"
+ },
+ {
+  "key": "changes.examined_rule.never_examined_added_packages",
+  "value": 4,
+  "unit": "count",
+  "display": "4"
+ },
+ {
+  "key": "changes.link_time_per_package.pairs_moved",
+  "value": 22,
+  "unit": "count",
+  "display": "22"
+ },
+ {
+  "key": "clauses.default.V2023.examined_earlier_revision_only.packages",
+  "value": 4,
+  "unit": "count",
+  "display": "4"
+ },
+ {
+  "key": "clauses.default.V2023.examined_earlier_revision_only.strong",
+  "value": 4,
+  "unit": "count",
+  "display": "4"
+ },
+ {
+  "key": "clauses.default.V2023.slow_link_not_assessed.p90.packages",
+  "value": 131,
+  "unit": "count",
+  "display": "131"
+ },
+ {
+  "key": "clauses.default.V2023.slow_link_not_assessed.p90.strong",
+  "value": 112,
+  "unit": "count",
+  "display": "112"
+ },
+ {
+  "key": "clauses.default.V2023.slow_link_not_assessed.packages",
+  "value": 224,
+  "unit": "count",
+  "display": "224"
+ },
+ {
+  "key": "clauses.default.V2023.slow_link_not_assessed.strong",
+  "value": 191,
+  "unit": "count",
+  "display": "191"
+ },
+ {
+  "key": "clauses.examined_earlier_revision_only.V2023.in_snapshot",
+  "value": 4,
+  "unit": "count",
+  "display": "4"
+ },
+ {
+  "key": "clauses.examined_earlier_revision_only.V2023.packages",
+  "value": 12,
+  "unit": "count",
+  "display": "12"
+ },
+ {
+  "key": "clauses.examined_earlier_revision_only.V2026.in_snapshot",
+  "value": 8,
+  "unit": "count",
+  "display": "8"
+ },
+ {
+  "key": "clauses.examined_earlier_revision_only.V2026.packages",
+  "value": 23,
+  "unit": "count",
+  "display": "23"
+ },
+ {
+  "key": "clauses.slow_link_reviewed_only.V2023.packages_changed",
+  "value": 0,
+  "unit": "count",
+  "display": "0"
+ },
+ {
+  "key": "clauses.slow_link_reviewed_only.V2023.packages_named",
+  "value": 694,
+  "unit": "count",
+  "display": "694"
+ },
+ {
+  "key": "clauses.slow_link_reviewed_only.V2026.packages_changed",
+  "value": 0,
+  "unit": "count",
+  "display": "0"
+ },
+ {
+  "key": "clauses.slow_link_reviewed_only.V2026.packages_named",
+  "value": 1541,
+  "unit": "count",
+  "display": "1,541"
+ },
+ {
+  "key": "code_sample.population.pypi.no_release_no_repo",
+  "value": 5,
+  "unit": "count",
+  "display": "5"
+ },
+ {
+  "key": "code_sample.population.pypi.packages",
+  "value": 663,
+  "unit": "count",
+  "display": "663"
+ },
+ {
+  "key": "euvd.V2023.long_silent.with_record",
+  "value": 92,
+  "unit": "count",
+  "display": "92"
+ },
+ {
+  "key": "euvd.V2023.new",
+  "value": 57,
+  "unit": "count",
+  "display": "57"
+ },
+ {
+  "key": "euvd.V2023.new_without_rule",
+  "value": 56,
+  "unit": "count",
+  "display": "56"
+ },
+ {
+  "key": "euvd.V2026.long_silent.with_record",
+  "value": 390,
+  "unit": "count",
+  "display": "390"
+ },
+ {
+  "key": "euvd.V2026.new",
+  "value": 286,
+  "unit": "count",
+  "display": "286"
+ },
+ {
+  "key": "euvd.V2026.share.est.judged",
+  "value": 0.6021065962258015,
+  "unit": "share",
+  "display": "60.21%"
+ },
+ {
+  "key": "euvd.V2026.share.est.upper",
+  "value": 0.5869542783450068,
+  "unit": "share",
+  "display": "58.70%"
+ },
+ {
+  "key": "euvd.records.V2026",
+  "value": 413466,
+  "unit": "count",
+  "display": "413,466"
+ },
+ {
+  "key": "euvd.sample.counts",
+  "value": 24,
+  "unit": "count",
+  "display": "24"
+ },
+ {
+  "key": "euvd.sample.judged",
+  "value": 50,
+  "unit": "count",
+  "display": "50"
+ },
+ {
+  "key": "euvd.sample.not",
+  "value": 24,
+  "unit": "count",
+  "display": "24"
+ },
+ {
+  "key": "euvd.sample.undecided",
+  "value": 2,
+  "unit": "count",
+  "display": "2"
+ },
+ {
+  "key": "events_prior.case.both_classes.absent_from_the_V2023_snapshot.rows.before_own_vector_rule",
+  "value": 38,
+  "unit": "count",
+  "display": "38",
+  "source": "the authors' registry, version r1 of this key (the key's first version)",
+  "reason": "the events absent from the 2023 snapshot, before the change that scored each CVSS v4 change of the NVD history from its own vector"
+ },
+ {
+  "key": "events_prior.case.both_classes.events_v2023.before_own_vector_rule",
+  "value": 79,
+  "unit": "count",
+  "display": "79",
+  "source": "the authors' registry, version r1 of this key (the key's first version)",
+  "reason": "the events after the 2023 cut-off, before the change that scored each CVSS v4 change of the NVD history from its own vector"
+ },
+ {
+  "key": "events_prior.events.pairs.before_own_vector_rule",
+  "value": 86,
+  "unit": "count",
+  "display": "86",
+  "source": "the authors' registry, version r1 of this key (the key's first version)",
+  "reason": "the CVE and package combinations of the events, before the change that scored each CVSS v4 change of the NVD history from its own vector"
+ },
+ {
+  "key": "events_prior.events.rows.before_own_vector_rule",
+  "value": 88,
+  "unit": "count",
+  "display": "88",
+  "source": "the authors' registry, version r1 of this key (the key's first version)",
+  "reason": "the events, before the change that scored each CVSS v4 change of the NVD history from its own vector"
+ },
+ {
+  "key": "events_prior.events.severe_late.rows.before_own_vector_rule",
+  "value": 65,
+  "unit": "count",
+  "display": "65",
+  "source": "the authors' registry, version r1 of this key (the key's first version)",
+  "reason": "the count before the change that scored each CVSS v4 change of the NVD history from its own vector"
+ },
+ {
+  "key": "events_prior.first_score.cves_read",
+  "value": 385,
+  "unit": "count",
+  "display": "385"
+ },
+ {
+  "key": "events_prior.first_score.nvd_first_after_cutoff",
+  "value": 0,
+  "unit": "count",
+  "display": "0"
+ },
+ {
+  "key": "events_prior.first_score.nvd_first_unreadable_later_readable",
+  "value": 0,
+  "unit": "count",
+  "display": "0"
+ },
+ {
+  "key": "events_prior.severe_late.high_before.advisory_first.top_package.cves",
+  "value": 12,
+  "unit": "count",
+  "display": "12"
+ },
+ {
+  "key": "events_prior.severe_late.high_before.cves",
+  "value": 19,
+  "unit": "count",
+  "display": "19"
+ },
+ {
+  "key": "judge.commercial.random",
+  "value": 50,
+  "unit": "count",
+  "display": "50"
+ },
+ {
+  "key": "judge.euvd.counts",
+  "value": 24,
+  "unit": "count",
+  "display": "24"
+ },
+ {
+  "key": "judge.euvd.judged",
+  "value": 50,
+  "unit": "count",
+  "display": "50"
+ },
+ {
+  "key": "judge.longsilent.packages",
+  "value": 90,
+  "unit": "count",
+  "display": "90"
+ },
+ {
+  "key": "judge.longsilent.second_read_agree",
+  "value": 10,
+  "unit": "count",
+  "display": "10"
+ },
+ {
+  "key": "judge.longsilent.second_read_checked",
+  "value": 10,
+  "unit": "count",
+  "display": "10"
+ },
+ {
+  "key": "judge.longsilent.second_read_pages",
+  "value": 96,
+  "unit": "count",
+  "display": "96"
+ },
+ {
+  "key": "judge.nvd_sample_1.corrections",
+  "value": 13,
+  "unit": "count",
+  "display": "13"
+ },
+ {
+  "key": "judge.nvd_sample_1.decided",
+  "value": 462,
+  "unit": "count",
+  "display": "462"
+ },
+ {
+  "key": "judge.nvd_sample_1.read",
+  "value": 462,
+  "unit": "count",
+  "display": "462"
+ },
+ {
+  "key": "judge.nvd_sample_1.sample",
+  "value": 400,
+  "unit": "count",
+  "display": "400"
+ },
+ {
+  "key": "judge.nvd_sample_1.second_read_agree",
+  "value": 38,
+  "unit": "count",
+  "display": "38"
+ },
+ {
+  "key": "judge.nvd_sample_1.second_read_checked",
+  "value": 40,
+  "unit": "count",
+  "display": "40"
+ },
+ {
+  "key": "judge.nvd_sample_2.counted",
+  "value": 293,
+  "unit": "count",
+  "display": "293"
+ },
+ {
+  "key": "judge.nvd_sample_2.read",
+  "value": 6504,
+  "unit": "count",
+  "display": "6,504"
+ },
+ {
+  "key": "judge.nvd_sample_2.sample_packages",
+  "value": 250,
+  "unit": "count",
+  "display": "250"
+ },
+ {
+  "key": "judge.nvd_sample_2.second_read_agree",
+  "value": 39,
+  "unit": "count",
+  "display": "39"
+ },
+ {
+  "key": "judge.nvd_sample_2.second_read_checked",
+  "value": 40,
+  "unit": "count",
+  "display": "40"
+ },
+ {
+  "key": "judge.opendb.exclusions",
+  "value": 100,
+  "unit": "count",
+  "display": "100"
+ },
+ {
+  "key": "judge.opendb.right",
+  "value": 51,
+  "unit": "count",
+  "display": "51"
+ },
+ {
+  "key": "judge.opendb.rule_agree",
+  "value": 71,
+  "unit": "count",
+  "display": "71"
+ },
+ {
+  "key": "judge.opendb.rule_n",
+  "value": 84,
+  "unit": "count",
+  "display": "84"
+ },
+ {
+  "key": "judge.opendb.sample",
+  "value": 80,
+  "unit": "count",
+  "display": "80"
+ },
+ {
+  "key": "judge.opendb.sample_d",
+  "value": 80,
+  "unit": "count",
+  "display": "80"
+ },
+ {
+  "key": "judge.pairs.agree",
+  "value": 50,
+  "unit": "count",
+  "display": "50"
+ },
+ {
+  "key": "judge.pairs.checks",
+  "value": 5,
+  "unit": "count",
+  "display": "5"
+ },
+ {
+  "key": "judge.pairs.rows_earlier_sample",
+  "value": 10,
+  "unit": "count",
+  "display": "10"
+ },
+ {
+  "key": "judge.pairs.rows_recorded",
+  "value": 50,
+  "unit": "count",
+  "display": "50"
+ },
+ {
+  "key": "nvd_check.cves_flagged_at_cutoff",
+  "value": 751,
+  "unit": "count",
+  "display": "751"
+ },
+ {
+  "key": "nvd_check.days_flagged_at_cutoff",
+  "value": 19,
+  "unit": "count",
+  "display": "19"
+ },
+ {
+  "key": "nvd_check.days_with_files",
+  "value": 105,
+  "unit": "count",
+  "display": "105"
+ },
+ {
+  "key": "nvd_full.pairs.candidates",
+  "value": 10174,
+  "unit": "count",
+  "display": "10,174"
+ },
+ {
+  "key": "nvd_full.sample_packages",
+  "value": 250,
+  "unit": "count",
+  "display": "250"
+ },
+ {
+  "key": "nvd_full.sens.est.states.p90.V2023.long_silent.share",
+  "value": 0.617732895538518,
+  "unit": "share",
+  "display": "61.77%"
+ },
+ {
+  "key": "nvd_full.sens.est.states.p90.V2026.long_silent.share",
+  "value": 0.6160933511926889,
+  "unit": "share",
+  "display": "61.61%"
+ },
+ {
+  "key": "nvd_full.sens.est_phigh.states.p90.V2026.long_silent.share",
+  "value": 0.6148320955405601,
+  "unit": "share",
+  "display": "61.48%"
+ },
+ {
+  "key": "nvd_full.sens.est_plow.states.p90.V2026.long_silent.share",
+  "value": 0.6168333911937594,
+  "unit": "share",
+  "display": "61.68%"
+ },
+ {
+  "key": "nvd_full.sens.upper.states.p90.V2023.long_silent.share",
+  "value": 0.602441505595117,
+  "unit": "share",
+  "display": "60.24%"
+ },
+ {
+  "key": "nvd_full.sens.upper.states.p90.V2026.long_silent.share",
+  "value": 0.5976566479877738,
+  "unit": "share",
+  "display": "59.77%"
+ },
+ {
+  "key": "nvd_full.silent_packages.p90",
+  "value": 9492,
+  "unit": "count",
+  "display": "9,492"
+ },
+ {
+  "key": "nvd_status.v2026_source.as_fetched",
+  "value": 6216,
+  "unit": "count",
+  "display": "6,216"
+ },
+ {
+  "key": "nvd_status.v2026_source.records",
+  "value": 6216,
+  "unit": "count",
+  "display": "6,216"
+ },
+ {
+  "key": "nvd_status.v2026_source.status_change",
+  "value": 0,
+  "unit": "count",
+  "display": "0"
+ },
+ {
+  "key": "osv_full.commercial.rest_p90",
+  "value": 20,
+  "unit": "count",
+  "display": "20"
+ },
+ {
+  "key": "osv_full.commercial.top1000",
+  "value": 30,
+  "unit": "count",
+  "display": "30"
+ },
+ {
+  "key": "osv_full.e.form_i.named.top1000.long_silent.any",
+  "value": 50,
+  "unit": "count",
+  "display": "50"
+ },
+ {
+  "key": "osv_full.e.form_i.named.top1000.long_silent.any.high",
+  "value": 0.1021530999036581,
+  "unit": "share",
+  "display": "10.22%"
+ },
+ {
+  "key": "osv_full.e.form_i.named.top1000.long_silent.any.low",
+  "value": 0.06013938269365059,
+  "unit": "share",
+  "display": "6.01%"
+ },
+ {
+  "key": "osv_full.e.form_i.named.top1000.long_silent.any.share",
+  "value": 0.07861635220125786,
+  "unit": "share",
+  "display": "7.86%"
+ },
+ {
+  "key": "osv_full.e.form_i.named.top1000.long_silent.base",
+  "value": 636,
+  "unit": "count",
+  "display": "636"
+ },
+ {
+  "key": "osv_full.e.form_i.states.p90.V2023.long_silent.share",
+  "value": 0.6207527975584944,
+  "unit": "share",
+  "display": "62.08%"
+ },
+ {
+  "key": "osv_full.e.form_i.states.p90.V2026.long_silent.share",
+  "value": 0.6227203260315843,
+  "unit": "share",
+  "display": "62.27%"
+ },
+ {
+  "key": "othersources.commercial.random.base",
+  "value": 50,
+  "unit": "count",
+  "display": "50"
+ },
+ {
+  "key": "othersources.commercial.random.entry",
+  "value": 2,
+  "unit": "count",
+  "display": "2"
+ },
+ {
+  "key": "othersources.commercial.random.entry_no_open",
+  "value": 2,
+  "unit": "count",
+  "display": "2"
+ },
+ {
+  "key": "othersources.stratum.A60.any",
+  "value": 9,
+  "unit": "count",
+  "display": "9"
+ },
+ {
+  "key": "othersources.stratum.A60.packages",
+  "value": 60,
+  "unit": "count",
+  "display": "60"
+ },
+ {
+  "key": "othersources.stratum.C.any",
+  "value": 1,
+  "unit": "count",
+  "display": "1"
+ },
+ {
+  "key": "othersources.stratum.C.packages",
+  "value": 30,
+  "unit": "count",
+  "display": "30"
+ },
+ {
+  "key": "pair_time.2023.advisories",
+  "value": 519,
+  "unit": "count",
+  "display": "519"
+ },
+ {
+  "key": "pair_time.2023.dependent_days_share",
+  "value": 0.017245333130385034,
+  "unit": "share",
+  "display": "1.72%"
+ },
+ {
+  "key": "pair_time.2023.late_link_share",
+  "value": 0.0789980732177264,
+  "unit": "share",
+  "display": "7.9%"
+ },
+ {
+  "key": "pair_time.2023.p90_link_lag_days",
+  "value": 11.2549375,
+  "unit": "days",
+  "display": "11.25"
+ },
+ {
+  "key": "pair_time.2024.advisories",
+  "value": 671,
+  "unit": "count",
+  "display": "671"
+ },
+ {
+  "key": "pair_time.2024.dependent_days_share",
+  "value": 0.010953665503941976,
+  "unit": "share",
+  "display": "1.10%"
+ },
+ {
+  "key": "pair_time.2024.late_link_share",
+  "value": 0.07004470938897168,
+  "unit": "share",
+  "display": "7.0%"
+ },
+ {
+  "key": "pair_time.2024.p90_link_lag_days",
+  "value": 6.960833333333333,
+  "unit": "days",
+  "display": "6.96"
+ },
+ {
+  "key": "pair_time.2025.advisories",
+  "value": 718,
+  "unit": "count",
+  "display": "718"
+ },
+ {
+  "key": "pair_time.2025.dependent_days_share",
+  "value": 0.07027134708270284,
+  "unit": "share",
+  "display": "7.03%"
+ },
+ {
+  "key": "pair_time.2025.late_link_share",
+  "value": 0.06406685236768803,
+  "unit": "share",
+  "display": "6.4%"
+ },
+ {
+  "key": "pair_time.2025.p90_link_lag_days",
+  "value": 4.228444444444493,
+  "unit": "days",
+  "display": "4.23"
+ },
+ {
+  "key": "pair_time.2026_before_15_Apr.advisories",
+  "value": 611,
+  "unit": "count",
+  "display": "611"
+ },
+ {
+  "key": "pair_time.2026_before_15_Apr.dependent_days_share",
+  "value": 0.007592486019328142,
+  "unit": "share",
+  "display": "0.76%"
+ },
+ {
+  "key": "pair_time.2026_before_15_Apr.late_link_share",
+  "value": 0.04597701149425287,
+  "unit": "share",
+  "display": "4.6%"
+ },
+ {
+  "key": "pair_time.2026_before_15_Apr.p90_link_lag_days",
+  "value": 2.526689814814815,
+  "unit": "days",
+  "display": "2.53"
+ },
+ {
+  "key": "pair_time.2026_from_15_Apr.advisories",
+  "value": 1822,
+  "unit": "count",
+  "display": "1,822"
+ },
+ {
+  "key": "pair_time.2026_from_15_Apr.dependent_days_share",
+  "value": 0.06126135357636533,
+  "unit": "share",
+  "display": "6.13%"
+ },
+ {
+  "key": "pair_time.2026_from_15_Apr.late_link_share",
+  "value": 0.12585034013605442,
+  "unit": "share",
+  "display": "12.6%"
+ },
+ {
+  "key": "pair_time.2026_from_15_Apr.p90_link_lag_days",
+  "value": 36.96495833333334,
+  "unit": "days",
+  "display": "36.96"
+ },
+ {
+  "key": "pair_time.before_2023.advisories",
+  "value": 1,
+  "unit": "count",
+  "display": "1"
+ },
+ {
+  "key": "reused_name.V2026.long_silent.share.u_as_new",
+  "value": 0.6377666836474783,
+  "unit": "share",
+  "display": "63.78%"
+ },
+ {
+  "key": "events.state.examined_gap.share_present.before_one_rule_copy",
+  "value": 0.04878048780487805,
+  "unit": "share",
+  "display": "4.88%"
+ },
+ {
+  "key": "s4.items",
+  "value": 50,
+  "unit": "count",
+  "display": "50"
+ },
+ {
+  "key": "s4.judges_per_item",
+  "value": 1,
+  "unit": "count",
+  "display": "1"
+ },
+ {
+  "key": "s4.new",
+  "value": 1,
+  "unit": "count",
+  "display": "1"
+ },
+ {
+  "key": "s4.same",
+  "value": 43,
+  "unit": "count",
+  "display": "43"
+ },
+ {
+  "key": "s4.second.agree",
+  "value": 10,
+  "unit": "count",
+  "display": "10"
+ },
+ {
+  "key": "s4.second.items",
+  "value": 10,
+  "unit": "count",
+  "display": "10"
+ },
+ {
+  "key": "s4.share_new",
+  "value": 0.022727272727272728,
+  "unit": "share",
+  "display": "2.27%"
+ },
+ {
+  "key": "s4.share_new.high",
+  "value": 0.11807709698213287,
+  "unit": "share",
+  "display": "11.81%"
+ },
+ {
+  "key": "s4.share_new.low",
+  "value": 0.004023252060053229,
+  "unit": "share",
+  "display": "0.40%"
+ },
+ {
+  "key": "s4.share_new.u_as_new",
+  "value": 0.14,
+  "unit": "share",
+  "display": "14.00%"
+ },
+ {
+  "key": "s4.undecided",
+  "value": 6,
+  "unit": "count",
+  "display": "6"
+ },
+ {
+  "key": "scoring_base.advisories_30d.2026.nvd_record",
+  "value": 1928,
+  "unit": "count",
+  "display": "1,928"
+ },
+ {
+  "key": "scoring_base.advisories_30d.2026_from_15_Apr.nvd_record",
+  "value": 1378,
+  "unit": "count",
+  "display": "1,378"
+ },
+ {
+  "key": "strict.packages",
+  "value": 31,
+  "unit": "count",
+  "display": "31"
+ },
+ {
+  "key": "events_prior.case.both_classes.strong.rows.before_young_silent_rule",
+  "value": 23,
+  "unit": "count",
+  "display": "23",
+  "source": "the authors' registry, version r2 of this key, held there under the key's earlier name",
+  "reason": "the count before the change that placed young-silent components outside both classes"
+ },
+ {
+  "key": "vs.r01.estimated",
+  "value": 0.6255476311767703,
+  "unit": "share",
+  "display": "62.55%"
+ },
+ {
+  "key": "vs.r01.strict",
+  "value": 0.6472745797249109,
+  "unit": "share",
+  "display": "64.73%"
+ },
+ {
+  "key": "vs.r03.estimated",
+  "value": 0.6215668442075727,
+  "unit": "share",
+  "display": "62.16%"
+ },
+ {
+  "key": "vs.r04.estimated",
+  "value": 0.6208092149443146,
+  "unit": "share",
+  "display": "62.08%"
+ },
+ {
+  "key": "vs.r05.estimated",
+  "value": 0.6220113821248823,
+  "unit": "share",
+  "display": "62.20%"
+ },
+ {
+  "key": "vs.r06.estimated",
+  "value": 0.6104920190185091,
+  "unit": "share",
+  "display": "61.05%"
+ },
+ {
+  "key": "vs.r07.estimated",
+  "value": 0.6088132695955544,
+  "unit": "share",
+  "display": "60.88%"
+ },
+ {
+  "key": "vs.r07.estimated_high",
+  "value": 0.618422700651965,
+  "unit": "share",
+  "display": "61.84%"
+ },
+ {
+  "key": "vs.r07.estimated_low",
+  "value": 0.6005043800630228,
+  "unit": "share",
+  "display": "60.05%"
+ },
+ {
+  "key": "vs.r07.wider",
+  "value": 0.587500855050524,
+  "unit": "share",
+  "display": "58.75%"
+ },
+ {
+  "key": "vs.r08.estimated",
+  "value": 0.65796726162952,
+  "unit": "share",
+  "display": "65.80%"
+ },
+ {
+  "key": "vs.r09.estimated",
+  "value": 0.6483767887741397,
+  "unit": "share",
+  "display": "64.84%"
+ },
+ {
+  "key": "vs.r09.estimated_high",
+  "value": 0.6504330106979114,
+  "unit": "share",
+  "display": "65.04%"
+ },
+ {
+  "key": "vs.r09.estimated_low",
+  "value": 0.6439705989374863,
+  "unit": "share",
+  "display": "64.40%"
+ },
+ {
+  "key": "vs.r10.strict",
+  "value": 0.6452299356272866,
+  "unit": "share",
+  "display": "64.52%"
+ },
+ {
+  "key": "vs.r10.wider",
+  "value": 0.6141040581437933,
+  "unit": "share",
+  "display": "61.41%"
+ },
+ {
+  "key": "vs.r11.estimated",
+  "value": 0.6085339191713364,
+  "unit": "share",
+  "display": "60.85%"
+ },
+ {
+  "key": "vs.r11.wider",
+  "value": 0.5957370444125412,
+  "unit": "share",
+  "display": "59.57%"
+ },
+ {
+  "key": "vs.r12.estimated",
+  "value": 0.6247685761683052,
+  "unit": "share",
+  "display": "62.48%"
+ },
+ {
+  "key": "vs.r12.strict",
+  "value": 0.6541200406917599,
+  "unit": "share",
+  "display": "65.41%"
+ },
+ {
+  "key": "vs.r13.estimated",
+  "value": 0.6229545378021387,
+  "unit": "share",
+  "display": "62.30%"
+ },
+ {
+  "key": "vs.r14.estimated",
+  "value": 0.6137690848153041,
+  "unit": "share",
+  "display": "61.38%"
+ },
+ {
+  "key": "vs.r15.estimated",
+  "value": 0.665765054857295,
+  "unit": "share",
+  "display": "66.58%"
+ },
+ {
+  "key": "vs.r16.estimated",
+  "value": 0.8425300906999297,
+  "unit": "share",
+  "display": "84.25%"
+ },
+ {
+  "key": "vs.r18.strict",
+  "value": 8.0,
+  "unit": "count",
+  "display": "8"
+ },
+ {
+  "key": "xdb_check.all.holds",
+  "value": 88,
+  "unit": "count",
+  "display": "88"
+ },
+ {
+  "key": "xdb_check.all.judged",
+  "value": 110,
+  "unit": "count",
+  "display": "110"
+ },
+ {
+  "key": "xdb_check.p90.V2026.long_silent.share.confirmed_only",
+  "value": 0.6236372898624555,
+  "unit": "share",
+  "display": "62.36%"
+ },
+ {
+  "key": "xdb_check.packages.does_not_hold",
+  "value": 9,
+  "unit": "count",
+  "display": "9"
+ },
+ {
+  "key": "xdb_check.packages.holds",
+  "value": 41,
+  "unit": "count",
+  "display": "41"
+ },
+ {
+  "key": "xdb_check.packages.judged",
+  "value": 50,
+  "unit": "count",
+  "display": "50"
+ }
+]

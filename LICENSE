@@ -1,0 +1,45 @@
+This repository holds code, data and documentation under the licences below.
+
+Code: PolyForm Noncommercial License 1.0.0
+
+Applies to: every file under `scripts/`, `sql/` and `netguard/`, and `run_release.py`.
+
+Required Notice: Copyright 2026 dr0 (https://github.com/dr0)
+
+Licence terms: https://polyformproject.org/licenses/noncommercial/1.0.0
+
+Data and documentation: CC BY 4.0
+
+Applies to: every other file of the repository: `data/`, `results/`, `values/`, `docs/`, `RECORDED_VALUES.json`, `README.md`, `CITATION.cff`, `MANIFEST.sha256`, `THIRD_PARTY_NOTICES.md`, `requirements-lock.txt`, `.gitignore`, `.gitattributes` and this file.
+
+Copyright 2026 dr0. Licence terms: https://creativecommons.org/licenses/by/4.0/
+
+The values that `THIRD_PARTY_NOTICES.md` lists as computed in part from Safety DB's free edition are offered under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/) where that source's licence reaches them.
+
+Material taken from the sources below keeps its own licence or terms, and this release adds no terms to it.
+
+Third-party notices: `THIRD_PARTY_NOTICES.md` holds the notice that the CVE Program asks a copy to carry, a note on the licence of GitLab's advisory database, open-source edition, and a note on the values computed in part from Safety DB's free edition.
+
+Attribution: cite the release as `CITATION.cff` gives it, and credit the sources below.
+
+Sources of the data, each under the licence or terms named:
+
+- GitHub Advisory Database: CC BY 4.0 (https://github.com/github/advisory-database/blob/main/LICENSE.md).
+- CVE Program records and identifiers: used under the CVE Terms of Use (https://www.cve.org/Legal/TermsOfUse); MITRE's copyright designation and the terms' "CVE Usage" licence are in `THIRD_PARTY_NOTICES.md`.
+- The data that deps.dev (Open Source Insights) generates, on BigQuery: CC BY 4.0 (https://docs.deps.dev/bigquery/v1/).
+- National Vulnerability Database (NVD), NIST: public domain, as NIST's page for developers, https://nvd.nist.gov/developers/start-here, states: "All NIST publications are available in the public domain according to Title 17 of the United States Code". This product uses the NVD API but is not endorsed or certified by the NVD (https://nvd.nist.gov/developers/terms-of-use).
+- CISA Known Exploited Vulnerabilities catalogue: CC0 (https://github.com/cisagov/kev-data).
+- PyPI's public BigQuery tables: CC BY 4.0, as PyPI's documentation links (https://docs.pypi.org/api/bigquery/). PyPI's JSON API: used under PyPI's terms of service (https://policies.python.org/pypi.org/Terms-of-Service/).
+- FIRST's CVSS v4.0 calculator (https://github.com/FIRSTdotorg/cvss-v4-calculator): its copyright notice, conditions and disclaimer are copied in the header of `scripts/38_cvss4.py`.
+
+The study also matched packages against these public sources:
+
+- OSV: each record under the licence of its upstream source, as OSV's data sources page lists them (https://google.github.io/osv.dev/data/).
+- PyPA Advisory Database: CC BY 4.0 (https://github.com/pypa/advisory-database).
+- GitLab's advisory database, open-source edition, the advisories-community repository at https://gitlab.com/gitlab-org/advisories-community: the MIT License, as the repository's licence file states (https://gitlab.com/gitlab-org/advisories-community/-/blob/main/LICENSE); no GitLab record ships, only values computed in part from its records.
+- Safety DB's free edition, from https://github.com/pyupio/safety-db: its LICENSE file at the commits read names CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/); its README names CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/); only values computed in part from it ship, as `THIRD_PARTY_NOTICES.md` says.
+- The European vulnerability database (EUVD) of the European Union Agency for Cybersecurity, ENISA, at https://euvd.enisa.europa.eu/; its records were taken from its public interface, https://euvdservices.enisa.europa.eu/api/search, and no record ships, only counts and values computed from them.
+
+The inspected packages' source distributions and the commit history of their public repositories were read under each package's own licence.
+
+The study also looked up samples of packages on the package pages of Snyk's commercial vulnerability database (https://security.snyk.io/), in a web browser; only counts from these lookups ship.

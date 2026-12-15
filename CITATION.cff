@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Silent dependencies: what is and is not observable about open-source Python packages in the public vulnerability record"
+type: software
+abstract: "The release at https://github.com/dr0/pypi-vuln-observability holds the processing code and the derived tables. It also holds the measured values the paper prints and the documentation that the text cites as Parts R1 to R9."
+authors:
+  - name: "The pypi-vuln-observability authors"
+url: "https://github.com/dr0/pypi-vuln-observability"
+repository-code: "https://github.com/dr0/pypi-vuln-observability"
+license:
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-4.0
+  - CC-BY-NC-SA-4.0
+date-released: 2026-12-15

@@ -1,0 +1,70 @@
+{
+ "V2023": {
+  "by_kind": {
+   "p90": {
+    "above_no_advisory_under_five_years_or_no_age": 1402,
+    "above_p90": 4915,
+    "above_with_advisory": 271,
+    "count": 3242,
+    "packages_present": 48637,
+    "share_of_above_p90": 0.6596134282807732,
+    "sum_dependents": 2067758,
+    "threshold": 23.0
+   },
+   "p99": {
+    "above_no_advisory_under_five_years_or_no_age": 85,
+    "above_p90": 487,
+    "above_with_advisory": 84,
+    "count": 318,
+    "packages_present": 48637,
+    "share_of_above_p90": 0.6529774127310062,
+    "sum_dependents": 1714533,
+    "threshold": 802.2799999999988
+   },
+   "top1000": {
+    "above_no_advisory_under_five_years_or_no_age": 190,
+    "above_p90": 1000,
+    "above_with_advisory": 125,
+    "count": 685,
+    "packages_present": 48637,
+    "share_of_above_p90": 0.685,
+    "sum_dependents": 1884136,
+    "threshold": 282
+   }
+  }
+ },
+ "V2026": {
+  "by_kind": {
+   "p90": {
+    "above_no_advisory_under_five_years_or_no_age": 2800,
+    "above_p90": 9815,
+    "above_with_advisory": 631,
+    "count": 6384,
+    "packages_present": 96769,
+    "share_of_above_p90": 0.6504330106979114,
+    "sum_dependents": 6355081,
+    "threshold": 21.0
+   },
+   "p99": {
+    "above_no_advisory_under_five_years_or_no_age": 140,
+    "above_p90": 969,
+    "above_with_advisory": 215,
+    "count": 614,
+    "packages_present": 96769,
+    "share_of_above_p90": 0.6336429308565531,
+    "sum_dependents": 5639639,
+    "threshold": 831.0
+   },
+   "top1000": {
+    "above_no_advisory_under_five_years_or_no_age": 144,
+    "above_p90": 1000,
+    "above_with_advisory": 220,
+    "count": 636,
+    "packages_present": 96769,
+    "share_of_above_p90": 0.636,
+    "sum_dependents": 5657287,
+    "threshold": 780
+   }
+  }
+ }
+}
